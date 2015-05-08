@@ -3,7 +3,7 @@
 ## Deployment packages
 The storefront has its own separate installation packages
 
-The deployment packages are available under Releases along with documentation
+The deployment packages are available under [Releases](https://github.com/Sitecore/Reference-Storefront/releases) along with documentation
 
 ## Community Contribution
 To learn how to contribute to the Sitecore Reference Storefront project, [see the FAQ](https://github.com/Sitecore/Reference-Storefront/wiki/Contributor-License-Agreement-FAQ)
@@ -27,4 +27,4 @@ It is taking full advantage of the Sitecore Commerce Connect framework by:
 * By using Sitecore Commerce Connect the integration is based on a standardized framework and commerce API where engagement comes out-of-the-box
 * Based on state of the art technologies including the latest Sitecore offerings in form Sitecore Experience Platform 8 and Sitecore Commerce 8
 
-For more information, see the detailed Capabilities and Features section 
+For more information, see the detailed [Capabilities and Features](https://github.com/Sitecore/Reference-Storefront/wiki/Capabilities-and-Features) section 
