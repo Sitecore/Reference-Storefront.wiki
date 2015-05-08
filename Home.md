@@ -22,3 +22,9 @@ It is taking full advantage of the Sitecore Commerce Connect framework by:
 * Collecting intelligence on customer behaviour, registering outcomes, goals and page events
 * Providing rules for personalizing the individual customer experience based on customer behaviour from intelligence collected
 * Providing default engagement automation plans for follow-up based on customer behaviour from intelligence collected
+
+## Advantages over competitor offerings
+* By using Sitecore Commerce Connect the integration is based on a standardized framework and commerce API where engagement comes out-of-the-box
+* Based on state of the art technologies including the latest Sitecore offerings in form Sitecore Experience Platform 8 and Sitecore Commerce 8
+
+For more information, see the detailed Capabilities and Features section 
