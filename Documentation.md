@@ -1,5 +1,5 @@
 ## Deployment Guide
-For information about how to install the two versions of the Sitecore Reference Storefront, please consult the shared Sitecore Commerce Deployment Guide found on [http://dev.sitecore.net](https://dev.sitecore.net)
+For information about how to install the two versions of the Sitecore Reference Storefront, please consult the shared Sitecore Commerce Deployment Guide found on [http://dev.sitecore.net](https://dev.sitecore.net/Downloads/Sitecore_Commerce.aspx)
 
 ## Release Notes
 Release notes can be found under [Releases - Sitecore Reference Storefront Release Notes](https://github.com/Sitecore/Reference-Storefront/releases)
