@@ -27,4 +27,4 @@ It is taking full advantage of the Sitecore Commerce Connect framework by:
 * By using Sitecore Commerce Connect the integration is based on a standardized framework and commerce API where engagement comes out-of-the-box
 * Based on state of the art technologies including the latest Sitecore offerings in form Sitecore Experience Platform 8 and Sitecore Commerce 8
 
-For more information, see the detailed [Sitecore Reference Storefront Spec sheet](https://github.com/Sitecore/Reference-Storefront/Releases) section 
+For more information, see the detailed [Sitecore Reference Storefront Spec sheet](https://github.com/Sitecore/Reference-Storefront/releases) section 
