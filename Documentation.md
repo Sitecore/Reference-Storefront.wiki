@@ -1,5 +1,5 @@
 ## Deployment Guide
-For information about how to install the two versions of the Sitecore Reference Storefront, please consult the shared Sitecore Commerce Deployment Guide found on [http://dev.sitecore.net](https://dev.sitecore.net/Downloads/Sitecore_Commerce.aspx) under both Sitecore Commerce powered by Commerce Server and Sitecore Commerce powered by Microsoft Dynamics:
+For information about how to install the two versions of the Sitecore Reference Storefront, please consult the shared Sitecore Commerce Deployment Guide found on [http://dev.sitecore.net](https://dev.sitecore.net/Downloads/Sitecore_Commerce.aspx) under both Sitecore Commerce powered by Commerce Server and Sitecore Commerce powered by Microsoft Dynamics®:
 * [A4 version] (https://dev.sitecore.net/~/media/Downloads/Sitecore_Commerce_powered_by_Commerce_Server/8,-d-,0/Sitecore_Commerce_powered_by_Commerce_Server_8/Secure/Sitecore_Commerce_Deployment_Guide_A4.ashx)
 * [Letter version] (https://dev.sitecore.net/~/media/Downloads/Sitecore_Commerce_powered_by_Commerce_Server/8,-d-,0/Sitecore_Commerce_powered_by_Commerce_Server_8/Secure/Sitecore_Commerce_Deployment_Guide_USLetter.ashx)
 
