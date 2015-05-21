@@ -11,3 +11,11 @@ Release notes can be found under [Releases - Sitecore Reference Storefront Spec 
 
 ## Screenshots
 Screenshots of the 2 versions can be found under [Releases - Sitecore Reference Storefront Screenshots](https://github.com/Sitecore/Reference-Storefront/releases)
+
+## Agreements
+All the following agreement documents can be found under [Releases] (https://github.com/Sitecore/Reference-Storefront/releases/tag/1.0)
+* Contributor License Agreement FAQ
+* Sitecore E-Commerce Services (SES) Contrib Project
+Corporate Contributor License Agreement
+* Sitecore E-Commerce Services (SES) Contrib Project
+Individual Contributor License Agreement
