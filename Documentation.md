@@ -3,6 +3,9 @@ For information about how to install the two versions of the Sitecore Reference 
 * [A4 version] (https://dev.sitecore.net/~/media/Downloads/Sitecore_Commerce_powered_by_Commerce_Server/8,-d-,0/Sitecore_Commerce_powered_by_Commerce_Server_8/Secure/Sitecore_Commerce_Deployment_Guide_A4.ashx)
 * [Letter version] (https://dev.sitecore.net/~/media/Downloads/Sitecore_Commerce_powered_by_Commerce_Server/8,-d-,0/Sitecore_Commerce_powered_by_Commerce_Server_8/Secure/Sitecore_Commerce_Deployment_Guide_USLetter.ashx)
 
+On YouTube you can find a video that guides you through the installation process of the Commerce Server based storefront: [Sitecore Commerce 8 powered by Commerce Server - Quick Install] (https://www.youtube.com/watch?v=i78F239RfiQ)
+It's not based on the latest release, but still gives an accurate account of the steps needed
+
 ## Release Notes
 Release notes can be found under [Releases - Sitecore Reference Storefront Release Notes](https://github.com/Sitecore/Reference-Storefront/releases)
 
