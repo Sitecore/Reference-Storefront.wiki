@@ -30,3 +30,6 @@ All the following agreement documents can be found under [Releases] (https://git
 Corporate Contributor License Agreement
 * Sitecore E-Commerce Services (SES) Contrib Project
 Individual Contributor License Agreement
+
+## Sitecore Commerce Documentation
+Sitecore commerce documentation can be found on [doc.sitecore.net] (https://doc.sitecore.net/sitecore_commerce)
