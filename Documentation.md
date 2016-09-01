@@ -17,6 +17,9 @@ It's not based on the latest release, but still gives an accurate account of the
 ## Release Notes
 Release notes can be found under [Releases - Sitecore Reference Storefront Release Notes](https://github.com/Sitecore/Reference-Storefront/releases)
 
+## Sitecore Commerce Documentation
+Sitecore commerce documentation can be found on [doc.sitecore.net] (https://doc.sitecore.net/sitecore_commerce)
+
 ## Spec sheet
 Release notes can be found under [Releases - Sitecore Reference Storefront Spec sheet](https://github.com/Sitecore/Reference-Storefront/releases)
 
@@ -31,5 +34,3 @@ Corporate Contributor License Agreement
 * Sitecore E-Commerce Services (SES) Contrib Project
 Individual Contributor License Agreement
 
-## Sitecore Commerce Documentation
-Sitecore commerce documentation can be found on [doc.sitecore.net] (https://doc.sitecore.net/sitecore_commerce)
