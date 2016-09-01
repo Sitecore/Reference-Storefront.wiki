@@ -3,6 +3,9 @@ For information about how to install the Sitecore Reference Storefront 8.2 for S
 * [SCpbCS Reference Storefront Setup Guide] (http://commercesdn.sitecore.net/SCpbCS82/SCpbCSRefSfGuide/en-us/index.html). A guide for setting up and using the Reference Storefront for Sitecore Commerce powered by Commerce Server
 * [SCpbMD Reference Storefront Setup Guide] (http://commercesdn.sitecore.net/SCpbMD82/SCpbMDRefSfGuide/en-us/index.html). A guide for setting up and using the Reference Storefront for Sitecore Commerce powered by Microsoft Dynamics
 
+Deployment guide for Sitecore Commerce 8.2 can be found here:
+* [Sitecore Commerce Deployment Guide] (http://commercesdn.sitecore.net/SCpbCS82/SitecoreCommerceDeploymentGuide/en-us/index.html). A comprehensive guide for deploying and building scalable and secure integrated Sitecore Commerce solutions
+
 
 For version 8.1, please consult the shared Sitecore Commerce Deployment Guide found on [http://dev.sitecore.net](https://dev.sitecore.net/Downloads/Sitecore_Commerce.aspx) under both Sitecore Commerce powered by Commerce Server and Sitecore Commerce powered by Microsoft Dynamics®:
 * [A4 version] (https://dev.sitecore.net/~/media/Downloads/Sitecore_Commerce_powered_by_Commerce_Server/8,-d-,0/Sitecore_Commerce_powered_by_Commerce_Server_8/Secure/Sitecore_Commerce_Deployment_Guide_A4.ashx)
