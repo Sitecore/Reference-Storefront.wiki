@@ -1,5 +1,5 @@
 ## Deployment Guide
-For information about how to install the Sitecore Reference Storefront 10.0.853 (8.2.1) for Sitecore Commerce and Sitecore Commerce Server respectively follow the links below:
+For information about how to install the Sitecore Reference Storefront for Sitecore Commerce and Sitecore Commerce Server respectively follow the links below:
 * [SCpbCS Reference Storefront Setup Guide] (http://commercesdn.sitecore.net/SCpbCS82/SCpbCSRefSfGuide/en-us/index.html). A guide for setting up and using the Reference Storefront for Sitecore Commerce powered by Commerce Server
 
 Deployment guide for Sitecore Commerce 8.2.1 can be found here:
